@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glint Clean Product | Premium Chemicals & Cosmetics</title>
+    <style>
+        /* General Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { color: #333; line-height: 1.6; }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #fff;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo { font-size: 24px; font-weight: bold; color: #2c3e50; }
+        .logo span { color: #3498db; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: #333; font-weight: 500; }
+
+        /* Hero Section with Video Background */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+        #bg-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            filter: brightness(50%);
+        }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 20px; }
+
+        /* Sections */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        
+        /* Services/Products Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .card h3 { margin-bottom: 15px; color: #2980b9; }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 40px 10%;
+            text-align: center;
+        }
+        .contact-info p { margin: 10px 0; }
+        .contact-info a { color: #3498db; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">GLINT <span>CLEAN</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <video autoplay muted loop id="bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-scientist-mixing-liquids-in-a-laboratory-4452-large.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+        <div class="hero-content">
+            <h1>Glint Clean Product</h1>
+            <p>Quality Chemicals, Luxury Perfumes, and Premium Cosmetics</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-title">
+            <h2>About Us</h2>
+        </div>
+        <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+            Glint Clean Product is a leading manufacturer of high-quality local chemical solutions and beauty products. From powerful cleaning agents like bleach and liquid soaps to delicate perfumes and cosmetics, we bridge the gap between industrial efficiency and personal care.
+        </p>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>Our Product Range</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Cleaning Agents</h3>
+                <p>Liquid Soap, Bleach, Bar Soap, and specialized detergents for home and industrial use.</p>
+            </div>
+            <div class="card">
+                <h3>Fragrances</h3>
+                <p>Long-lasting perfumes and body sprays crafted from the finest aromatic compounds.</p>
+            </div>
+            <div class="card">
+                <h3>Cosmetics</h3>
+                <p>A wide range of skincare and cosmetic products designed to enhance your natural glow.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>Contact Details</h2>
+        </div>
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:glintcleanproduct@gmail.com">glintcleanproduct@gmail.com</a></p>
+            <p><strong>Phone:</strong> 09069474898</p>
+            <p><strong>Address:</strong> Available upon request</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Glint Clean Product. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
